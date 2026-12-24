@@ -157,3 +157,13 @@ Shri Vishnu Engineering College for Women
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository!
+
+## 📸 Project Screenshots
+
+### Dashboard Overview
+
+![TaskFlow Dashboard](screenshots/dashboard.webp)
+
+### Task Management
+
+![Task List](screenshots/task-list.webp)
